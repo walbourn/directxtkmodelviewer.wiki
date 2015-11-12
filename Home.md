@@ -1,1 +1,1 @@
-The **DirectX Tool Kit Model Viewer** is a test application for validating ``.SDKMESH``, ``.VBO``, and/or ``.CMO`` files rendered using the [DirectX Tool Kit]().
+The **DirectX Tool Kit Model Viewer** is a test application for validating ``.SDKMESH``, ``.VBO``, and/or ``.CMO`` files rendered using the [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK).
