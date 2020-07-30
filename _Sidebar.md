@@ -9,6 +9,8 @@
 
 [DirectX Tool Kit for DirectX 11](https://github.com/Microsoft/DirectXTK)
 
+[Content Exporter](https://github.com/walbourn/contentexporter/)
+
 [DxCapsViewer](https://github.com/microsoft/DxCapsViewer)
 
 [DirectX Tool Kit for DirectX 12](https://github.com/Microsoft/DirectXTK12)
