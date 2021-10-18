@@ -1,6 +1,7 @@
 # For Use
 * Windows desktop apps
 * Windows 7 Service Pack 1
+* Xbox One XDK
 
 # For Development
 * Visual Studio 2017
